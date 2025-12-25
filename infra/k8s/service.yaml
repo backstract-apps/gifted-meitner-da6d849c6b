@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gifted-meitner-da6d849c6b-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: gifted-meitner-da6d849c6b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
